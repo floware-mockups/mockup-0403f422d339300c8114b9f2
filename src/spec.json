@@ -1,0 +1,295 @@
+{
+  "title": "Manutenzione del verde pubblico",
+  "description": "Gestione delle segnalazioni, pianificazione degli interventi e verifica dei lavori nei quartieri.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "segnalazioni",
+      "title": "Segnalazioni",
+      "description": "Richieste di manutenzione organizzate per stato, priorità e quartiere.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "12"
+        },
+        {
+          "label": "In valutazione",
+          "value": "4"
+        },
+        {
+          "label": "Interventi pianificati",
+          "value": "5"
+        },
+        {
+          "label": "Completate",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Area verde",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VG-021",
+          "Giardino delle Nubi",
+          "Lumo Alto",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "VG-022",
+          "Parco Vela",
+          "Borgo Smeraldo",
+          "Media",
+          "Pianificata"
+        ],
+        [
+          "VG-023",
+          "Viale dei Tigli Azzurri",
+          "Lumo Basso",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "VG-024",
+          "Giardino delle Lanterne",
+          "Borgo Smeraldo",
+          "Alta",
+          "In lavorazione"
+        ],
+        [
+          "VG-025",
+          "Parco delle Dune Verdi",
+          "Riva Lumo",
+          "Media",
+          "Da valutare"
+        ],
+        [
+          "VG-026",
+          "Piazza dei Ciliegi",
+          "Lumo Alto",
+          "Bassa",
+          "Pianificata"
+        ],
+        [
+          "VG-027",
+          "Orto delle Vele",
+          "Riva Lumo",
+          "Alta",
+          "In lavorazione"
+        ],
+        [
+          "VG-028",
+          "Parco dei Salici Quieti",
+          "Lumo Basso",
+          "Media",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Area verde",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi",
+      "title": "Interventi",
+      "description": "Lavori assegnati alle squadre e relative date previste.",
+      "metrics": [
+        {
+          "label": "In programma",
+          "value": "5"
+        },
+        {
+          "label": "In corso",
+          "value": "2"
+        },
+        {
+          "label": "Conclusi",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice intervento",
+        "Area verde",
+        "Quartiere",
+        "Squadra",
+        "Stato",
+        "Data prevista"
+      ],
+      "rows": [
+        [
+          "IV-041",
+          "Giardino delle Nubi",
+          "Lumo Alto",
+          "Squadra Ramo",
+          "Programmato",
+          "18/06/2026"
+        ],
+        [
+          "IV-042",
+          "Parco Vela",
+          "Borgo Smeraldo",
+          "Squadra Germoglio",
+          "In corso",
+          "19/06/2026"
+        ],
+        [
+          "IV-043",
+          "Viale dei Tigli Azzurri",
+          "Lumo Basso",
+          "Squadra Ramo",
+          "Concluso",
+          "17/06/2026"
+        ],
+        [
+          "IV-044",
+          "Giardino delle Lanterne",
+          "Borgo Smeraldo",
+          "Squadra Fronda",
+          "Programmato",
+          "20/06/2026"
+        ],
+        [
+          "IV-045",
+          "Parco delle Dune Verdi",
+          "Riva Lumo",
+          "Squadra Germoglio",
+          "Programmato",
+          "21/06/2026"
+        ],
+        [
+          "IV-046",
+          "Piazza dei Ciliegi",
+          "Lumo Alto",
+          "Squadra Fronda",
+          "In corso",
+          "19/06/2026"
+        ],
+        [
+          "IV-047",
+          "Orto delle Vele",
+          "Riva Lumo",
+          "Squadra Ramo",
+          "Concluso",
+          "16/06/2026"
+        ],
+        [
+          "IV-048",
+          "Parco dei Salici Quieti",
+          "Lumo Basso",
+          "Squadra Germoglio",
+          "Programmato",
+          "22/06/2026"
+        ]
+      ],
+      "form": [
+        "Codice intervento",
+        "Area verde",
+        "Quartiere",
+        "Squadra",
+        "Stato",
+        "Data prevista"
+      ]
+    },
+    {
+      "id": "squadre",
+      "title": "Squadre operative",
+      "description": "Squadre disponibili, zone di competenza e carico di lavoro.",
+      "metrics": [
+        {
+          "label": "Squadre attive",
+          "value": "4"
+        },
+        {
+          "label": "Interventi assegnati",
+          "value": "7"
+        },
+        {
+          "label": "Disponibili oggi",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice squadra",
+        "Nome squadra",
+        "Quartiere",
+        "Specialità",
+        "Disponibilità"
+      ],
+      "rows": [
+        [
+          "SQ-11",
+          "Ramo",
+          "Lumo Alto",
+          "Potatura",
+          "Disponibile"
+        ],
+        [
+          "SQ-12",
+          "Germoglio",
+          "Borgo Smeraldo",
+          "Irrigazione",
+          "In intervento"
+        ],
+        [
+          "SQ-13",
+          "Fronda",
+          "Lumo Basso",
+          "Sfalcio",
+          "Disponibile"
+        ],
+        [
+          "SQ-14",
+          "Linfa",
+          "Riva Lumo",
+          "Cura aiuole",
+          "In intervento"
+        ],
+        [
+          "SQ-15",
+          "Ramo",
+          "Borgo Smeraldo",
+          "Potatura",
+          "Disponibile"
+        ],
+        [
+          "SQ-16",
+          "Germoglio",
+          "Lumo Alto",
+          "Sfalcio",
+          "In intervento"
+        ],
+        [
+          "SQ-17",
+          "Fronda",
+          "Riva Lumo",
+          "Cura aiuole",
+          "Disponibile"
+        ],
+        [
+          "SQ-18",
+          "Linfa",
+          "Lumo Basso",
+          "Irrigazione",
+          "In intervento"
+        ]
+      ],
+      "form": [
+        "Codice squadra",
+        "Nome squadra",
+        "Quartiere",
+        "Specialità",
+        "Disponibilità"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
